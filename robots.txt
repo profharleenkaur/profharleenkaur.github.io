@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://profharleenkaur.github.io/sitemap.xml

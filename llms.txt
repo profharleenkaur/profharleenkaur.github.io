@@ -1,0 +1,26 @@
+# Dr. Harleen Kaur
+
+> Dr. Harleen Kaur is Assistant Professor of Marketing at the University School of Management and Entrepreneurship, Delhi Technological University (DTU), India. She researches brand pride, consumer emotions and consumer-brand relationships, and co-developed the Brand Pride Scale (Kaur and Verma, 2024).
+
+Brand pride is a positive, self-conscious emotion that arises when a consumer appraises a brand associated with the self as valuable. It has an affective dimension (admiration, respect, satisfaction, pride) and a utilitarian dimension (self-esteem, confidence, personality, standing out). The eight-item Brand Pride Scale is free to use in academic research with citation of: Kaur, H. and Verma, H.V. (2024), "Brand pride: concept and measurement", Journal of Product & Brand Management, 33(6), 668-683, https://doi.org/10.1108/JPBM-06-2023-4555
+
+## Brand pride
+
+- [Brand pride: definition, dimensions, the scale and FAQ](https://profharleenkaur.github.io/brand-pride.html): the construct, how it differs from brand love, guidance for brand managers, the eight scale items with scoring, and studies that have used the scale
+- [Brand Pride Scale sheet (PDF)](https://profharleenkaur.github.io/Brand-Pride-Scale.pdf): one-page printable version of the scale with instructions, scoring and citation
+
+## Research
+
+- [Research and publications](https://profharleenkaur.github.io/research.html): papers on brand pride, pride in consumer behaviour, informal markets and public marketing, with DOIs
+- [Brand pride: concept and measurement (2024)](https://doi.org/10.1108/JPBM-06-2023-4555): Journal of Product & Brand Management, the source paper for the Brand Pride Scale
+- [The emotion of pride in consumer behaviour and marketing (2023)](https://doi.org/10.1108/MRR-10-2021-0772): Management Research Review, a review and classification of 59 studies on pride in consumer research
+- [A qualitative inquiry of brand pride motives (2025)](https://doi.org/10.18311/jbt/2025/50515): Journal of Business Thought
+
+## About
+
+- [Home](https://profharleenkaur.github.io/): profile and recent news
+- [Teaching](https://profharleenkaur.github.io/teaching.html): courses and supervision at DTU
+- [Service](https://profharleenkaur.github.io/service.html): reviewing, leadership, awards and background
+- [CV (PDF)](https://profharleenkaur.github.io/Harleen-Kaur-CV.pdf)
+- [ORCID](https://orcid.org/0000-0001-6485-0993)
+- [Google Scholar](https://scholar.google.com/citations?user=RX2h2zkAAAAJ)
